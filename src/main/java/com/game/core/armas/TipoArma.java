@@ -1,4 +1,4 @@
-package com.game.core.entidade.armas;
+package com.game.core.armas;
 
 public enum TipoArma {
 

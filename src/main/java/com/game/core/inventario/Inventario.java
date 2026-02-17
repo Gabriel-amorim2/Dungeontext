@@ -1,6 +1,6 @@
-package com.game.core.entidade.inventario;
+package com.game.core.inventario;
 
-import com.game.core.entidade.objetos.Itens;
+import com.game.core.objetos.Itens;
 
 import java.util.List;
 

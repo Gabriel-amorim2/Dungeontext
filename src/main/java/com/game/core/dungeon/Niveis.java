@@ -1,4 +1,4 @@
-package com.game.core.entidade.dungeon;
+package com.game.core.dungeon;
 
 import java.util.List;
 

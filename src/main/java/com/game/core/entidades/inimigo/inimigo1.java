@@ -1,4 +1,4 @@
-package com.game.core.entidade.entidades.inimigo;
+package com.game.core.entidades.inimigo;
 
 public class inimigo1 extends EtidadeBase {
 

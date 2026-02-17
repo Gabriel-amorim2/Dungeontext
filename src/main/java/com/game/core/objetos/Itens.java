@@ -1,4 +1,4 @@
-package com.game.core.entidade.objetos;
+package com.game.core.objetos;
 
 public abstract class Itens {
 

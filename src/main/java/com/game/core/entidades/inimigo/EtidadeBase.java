@@ -1,6 +1,6 @@
-package com.game.core.entidade.entidades.inimigo;
+package com.game.core.entidades.inimigo;
 
-import com.game.core.entidade.entidades.Entidade;
+import com.game.core.entidades.Entidade;
 
 public  class EtidadeBase implements Entidade {
     private double nome;

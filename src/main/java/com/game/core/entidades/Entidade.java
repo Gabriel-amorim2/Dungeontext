@@ -1,4 +1,4 @@
-package com.game.core.entidade.entidades;
+package com.game.core.entidades;
 
 public interface Entidade {
 
